@@ -1,0 +1,18 @@
+{
+  "nazev": "1.9 TDI PD",
+  "pocet_valcu": 4,
+  "vrtani_mm": 79.5,
+  "zdvih_mm": 95.5,
+  "preplnovany": true,
+  "obeh": {
+    "epsilon": 16.5,
+    "alpha": 1.6,
+    "beta": 1.4
+  },
+  "mereno_pri_otackach": [
+    1000,
+    2000,
+    3000,
+    4000
+  ]
+}

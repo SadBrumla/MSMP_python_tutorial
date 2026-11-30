@@ -1,5 +1,5 @@
 """
-motor_funkce.py — vlastní malá knihovna motorových výpočtů (Cvičení 2)
+motor_funkce.py — vlastní malá knihovna motorových výpočtů (Cvičení 3)
 
 Tohle není nic jiného než soubor .py s funkcemi. Přesně takhle vypadá
 každá knihovna, kterou jste zatím importovali (math, matplotlib) — jen

@@ -1,0 +1,7 @@
+PROTOKOL O MĚŘENÍ NA MOTOROVÉ BRZDĚ
+==========================================
+Motor:            1.9 TDI PD
+Zdvihový objem:   1.896 l
+Naměřených bodů:  10
+------------------------------------------
+Maximální výkon:  77.1 kW při 4000 1/min

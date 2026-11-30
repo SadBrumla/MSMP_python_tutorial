@@ -1,0 +1,32 @@
+Objective: Build a text-based, turn-by-turn terminal game in Python using Object-Oriented Programming (OOP).
+
+1. Choose Your Theme
+Your game does not have to be medieval fantasy. Pick any setting you like—for example:
+
+Sci-Fi / Cyberpunk (Hackers, Drones, Laser Rifles)
+
+Post-Apocalyptic Survival (Scavengers, Mutants, Scrap Weapons)
+
+Sports / Street Racing / Pokémon-style Duels / Cooking Battles
+
+2. Required OOP Architecture
+Regardless of your theme, your code must be organized around at least four classes demonstrating Encapsulation, Composition, and Inheritance:
+
+An Item / Gear Class (e.g., Weapon, Tool, CarPart): Stores attributes that modify a character's stats (e.g., damage bonus, accuracy, energy cost).
+
+A Base Entity Class (e.g., Character, Fighter): Holds shared attributes (name, max_hp, current_hp, base stats, equipped item) and shared methods (attacking, taking damage, checking if alive).
+
+A Player Subclass (e.g., Hero, Player): Inherits from the base class and adds player-specific actions (e.g., healing, using a special ability, managing an inventory).
+
+An Opponent Subclass (e.g., Enemy, Boss): Inherits from the base class and includes loot/rewards dropped upon defeat.
+
+3. Design Your Own Game Mechanics
+Beyond basic attacks, implement at least two custom mechanics inside your class methods:
+
+Examples: Critical hit chances (random), stamina/mana costs, defensive shielding/armor, weapon durability, status effects (poison, stun), or a leveling-up system after defeating an opponent.
+
+4. Game Loop & Win/Loss Conditions
+
+Create a playable terminal loop (while loop with input()) where the player faces a sequence of at least 2–3 opponents, makes tactical choices each turn, and can equip dropped loot between fights.
+
+Ensure stats stay within valid bounds (e.g., HP never drops below 0 or exceeds max_hp) and handle invalid user inputs gracefully without crashing.
